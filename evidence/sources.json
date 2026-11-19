@@ -1,0 +1,56 @@
+{
+  "project": "HD 106315 b: Mixed TESS Evidence for a Warm Super-Earth",
+  "repository": "https://github.com/Biswajit1999/hd106315b-exoplanet-report",
+  "files": [
+    {
+      "label": "Data source notes",
+      "path": "data/SOURCE.md",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "System parameters",
+      "path": "data/system_parameters.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Tess2021336043614 s0046 0000000056815340 0217 s lc",
+      "path": "data/tess2021336043614-s0046-0000000056815340-0217-s_lc.fits",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Tess2025099153000 s0091 0000000056815340 0288 s lc",
+      "path": "data/tess2025099153000-s0091-0000000056815340-0288-s_lc.fits",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Summary statistics",
+      "path": "figures/summary_statistics.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Multisector statistics",
+      "path": "figures/multisector_statistics.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Hd106315b depth consistency",
+      "path": "figures/hd106315b_depth_consistency.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Hd106315b multisector transits",
+      "path": "figures/hd106315b_multisector_transits.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Hd106315b noise diagnostics",
+      "path": "figures/hd106315b_noise_diagnostics.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Hd106315b tess transit",
+      "path": "figures/hd106315b_tess_transit.png",
+      "role": "Figures"
+    }
+  ]
+}

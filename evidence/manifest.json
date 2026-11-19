@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "project": "HD 106315 b: Mixed TESS Evidence for a Warm Super-Earth",
+  "repository": "https://github.com/Biswajit1999/hd106315b-exoplanet-report",
+  "files": [
+    {
+      "label": "Data source notes",
+      "path": "data/SOURCE.md",
+      "role": "Data and provenance",
+      "bytes": 2425,
+      "sha256": "8910a5dccb77f2057b733765e6194bb24f313ff194e083090ea041be55a88285",
+      "hash_basis": "LF-normalised text",
+      "format": "MD"
+    },
+    {
+      "label": "System parameters",
+      "path": "data/system_parameters.csv",
+      "role": "Data and provenance",
+      "bytes": 491,
+      "sha256": "44ae8442c294f5fa83e75b534468d1f25b64c43860e639788925d47cd74d9595",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 1,
+      "columns": 21,
+      "headers": [
+        "pl_name",
+        "hostname",
+        "ra",
+        "dec",
+        "pl_orbper",
+        "pl_tranmid",
+        "pl_trandur"
+      ],
+      "preview": [
+        [
+          "HD 106315 b",
+          "HD 106315",
+          "183.4724742",
+          "-0.3934357",
+          "9.55237",
+          "2457586.5487",
+          "3.775"
+        ]
+      ]
+    },
+    {
+      "label": "Tess2021336043614 s0046 0000000056815340 0217 s lc",
+      "path": "data/tess2021336043614-s0046-0000000056815340-0217-s_lc.fits",
+      "role": "Data and provenance",
+      "bytes": 1984320,
+      "sha256": "aefc39ae0f189d1ef65f5a7116d8021c2c85f4f23221608a209bd32c31db920e",
+      "hash_basis": "exact bytes",
+      "format": "FITS"
+    },
+    {
+      "label": "Tess2025099153000 s0091 0000000056815340 0288 s lc",
+      "path": "data/tess2025099153000-s0091-0000000056815340-0288-s_lc.fits",
+      "role": "Data and provenance",
+      "bytes": 2007360,
+      "sha256": "d8f1d1476f03f55e5bdc9cf9f432002f8d121d50ea3e2627b2e9e6d725455802",
+      "hash_basis": "exact bytes",
+      "format": "FITS"
+    },
+    {
+      "label": "Summary statistics",
+      "path": "figures/summary_statistics.csv",
+      "role": "Tables and numerical results",
+      "bytes": 1192,
+      "sha256": "343b5ff39435d7a908df885ca0a1246d8b46ebd388c41243a701529196476510",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 36,
+      "columns": 3,
+      "headers": [
+        "quantity",
+        "value",
+        "unit"
+      ],
+      "preview": [
+        [
+          "sector",
+          "46",
+          "TESS sector"
+        ],
+        [
+          "period_days",
+          "9.55237",
+          "days; NASA Exoplanet Archive"
+        ],
+        [
+          "published_duration_hours",
+          "3.775",
+          "hours; NASA Exoplanet Archive"
+        ],
+        [
+          "a_over_rstar",
+          "15.0489216049",
+          "fixed from saved a and stellar radius"
+        ]
+      ]
+    },
+    {
+      "label": "Multisector statistics",
+      "path": "figures/multisector_statistics.csv",
+      "role": "Tables and numerical results",
+      "bytes": 513,
+      "sha256": "481ba3f2b47d9cbc326a9569afe3c73a1f8ebe638a345b1757ea48492f92c801",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+        "sector",
+        "filename",
+        "transit_events",
+        "n_points",
+        "transit_supported",
+        "delta_bic",
+        "timing_shift_hours"
+      ],
+      "preview": [
+        [
+          "46",
+          "tess2021336043614-s0046-0000000056815340-0217-s_lc.fits",
+          "3",
+          "2040",
+          "True",
+          "117.9516255",
+          "-1.333979835"
+        ],
+        [
+          "91",
+          "tess2025099153000-s0091-0000000056815340-0288-s_lc.fits",
+          "2",
+          "1204",
+          "False",
+          "5.280105809",
+          "-1.433345724"
+        ]
+      ]
+    },
+    {
+      "label": "Hd106315b depth consistency",
+      "path": "figures/hd106315b_depth_consistency.png",
+      "role": "Figures",
+      "bytes": 56354,
+      "sha256": "e1c8e2df8924f9bf62db0b035fdccf1a8ef545c3a949f0946813027cd72cc9cc",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Hd106315b multisector transits",
+      "path": "figures/hd106315b_multisector_transits.png",
+      "role": "Figures",
+      "bytes": 119103,
+      "sha256": "d59ec354ef3ab4eb5e8fe7b7eba641eaf1fb67a23e4bdf2326566413b1ca35e0",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Hd106315b noise diagnostics",
+      "path": "figures/hd106315b_noise_diagnostics.png",
+      "role": "Figures",
+      "bytes": 131449,
+      "sha256": "61d72c9ad75cb8a102676fb8750752428c0b58142298e9ca9a8b7abac3029ce1",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Hd106315b tess transit",
+      "path": "figures/hd106315b_tess_transit.png",
+      "role": "Figures",
+      "bytes": 208798,
+      "sha256": "1dbd2c0991d10b457cc2345562856b4e41c0d1ee25939cfdc21d00fa700ad2b8",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    }
+  ]
+}
