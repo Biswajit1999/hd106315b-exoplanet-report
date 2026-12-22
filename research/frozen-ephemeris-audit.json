@@ -1,0 +1,867 @@
+{
+  "inputFiles": [
+    "data/tess2021336043614-s0046-0000000056815340-0217-s_lc.fits",
+    "data/tess2025099153000-s0091-0000000056815340-0288-s_lc.fits"
+  ],
+  "inputBlobs": [
+    "eed63560d45a1ba2f251c463ee85dd4615ba47f6",
+    "a8a721da443d62e17d97c2d137c9eb3b64b5c9d4"
+  ],
+  "periodDays": 9.55237,
+  "historicalEpochBjd": 2457586.5487,
+  "trainingShiftHours": -1.333979835,
+  "baselineDifferencePpm": -89.41954843453493,
+  "baselineDifferenceNominalSigmaPpm": 74.92104513688892,
+  "result": [
+    {
+      "baselineWindowDurations": 1.5,
+      "centralHalfWidthDurations": 0.3,
+      "sectors": [
+        {
+          "sector": 46,
+          "goodCadences": 16386,
+          "events": [
+            {
+              "epoch": 206,
+              "bjd": 2459554.281337507,
+              "depth": 385.3005414542887,
+              "formalSigma": 71.46372076763413,
+              "nIn": 68,
+              "nSide": 182
+            },
+            {
+              "epoch": 207,
+              "bjd": 2459563.8337075072,
+              "depth": 305.42422376101985,
+              "formalSigma": 69.52786131427393,
+              "nIn": 68,
+              "nSide": 182
+            },
+            {
+              "epoch": 208,
+              "bjd": 2459573.386077507,
+              "depth": 376.6284533413215,
+              "formalSigma": 68.82151197307654,
+              "nIn": 68,
+              "nSide": 182
+            }
+          ],
+          "combined": {
+            "depthPpm": 355.3977144291462,
+            "formalSigmaPpm": 40.36326466028413,
+            "scatterInflatedSigmaPpm": 40.36326466028413,
+            "Q": 0.7868613329028348,
+            "n": 3,
+            "eventRange": [
+              305.42422376101985,
+              385.3005414542887
+            ]
+          },
+          "controls": [
+            {
+              "depth": -13.422088518018088,
+              "formalSigma": 74.63618572582237,
+              "nIn": 68,
+              "nSide": 182
+            },
+            {
+              "depth": 1.055424116378933,
+              "formalSigma": 70.65145937077176,
+              "nIn": 68,
+              "nSide": 181
+            },
+            {
+              "depth": -61.498334915636335,
+              "formalSigma": 69.59011454642815,
+              "nIn": 68,
+              "nSide": 182
+            },
+            {
+              "depth": 198.90307090794062,
+              "formalSigma": 79.71264363466794,
+              "nIn": 68,
+              "nSide": 123
+            },
+            {
+              "depth": -9.35373463453115,
+              "formalSigma": 68.88623531309575,
+              "nIn": 68,
+              "nSide": 182
+            },
+            {
+              "depth": 2.848987083984248,
+              "formalSigma": 68.77621881312884,
+              "nIn": 68,
+              "nSide": 182
+            }
+          ],
+          "controlMedian": -4.1491552590761085
+        },
+        {
+          "sector": 91,
+          "goodCadences": 10521,
+          "events": [
+            {
+              "epoch": 334,
+              "bjd": 2460776.984697507,
+              "depth": 305.868448629589,
+              "formalSigma": 68.122856194288,
+              "nIn": 68,
+              "nSide": 181
+            }
+          ],
+          "combined": {
+            "depthPpm": 305.868448629589,
+            "formalSigmaPpm": 68.122856194288,
+            "scatterInflatedSigmaPpm": 68.122856194288,
+            "Q": 0,
+            "n": 1,
+            "eventRange": [
+              305.868448629589,
+              305.868448629589
+            ]
+          },
+          "controls": [
+            {
+              "depth": -32.87642303609358,
+              "formalSigma": 68.14568915042045,
+              "nIn": 68,
+              "nSide": 181
+            },
+            {
+              "depth": 102.00446852869914,
+              "formalSigma": 68.14758420867868,
+              "nIn": 68,
+              "nSide": 181
+            },
+            {
+              "depth": -64.50309985160214,
+              "formalSigma": 67.85154546595663,
+              "nIn": 68,
+              "nSide": 181
+            },
+            {
+              "depth": 13.663203168187884,
+              "formalSigma": 67.9958429508276,
+              "nIn": 68,
+              "nSide": 181
+            }
+          ],
+          "controlMedian": -9.606609933952846
+        }
+      ]
+    },
+    {
+      "baselineWindowDurations": 1.5,
+      "centralHalfWidthDurations": 0.4,
+      "sectors": [
+        {
+          "sector": 46,
+          "goodCadences": 16386,
+          "events": [
+            {
+              "epoch": 206,
+              "bjd": 2459554.281337507,
+              "depth": 433.8777502649606,
+              "formalSigma": 64.79839459642179,
+              "nIn": 90,
+              "nSide": 182
+            },
+            {
+              "epoch": 207,
+              "bjd": 2459563.8337075072,
+              "depth": 321.45187385440164,
+              "formalSigma": 63.03874358110496,
+              "nIn": 90,
+              "nSide": 182
+            },
+            {
+              "epoch": 208,
+              "bjd": 2459573.386077507,
+              "depth": 365.28433246582995,
+              "formalSigma": 62.39892002890952,
+              "nIn": 90,
+              "nSide": 182
+            }
+          ],
+          "combined": {
+            "depthPpm": 372.391124832393,
+            "formalSigmaPpm": 36.59703954793044,
+            "scatterInflatedSigmaPpm": 36.59703954793044,
+            "Q": 1.5663312317234928,
+            "n": 3,
+            "eventRange": [
+              321.45187385440164,
+              433.8777502649606
+            ]
+          },
+          "controls": [
+            {
+              "depth": 5.981734942124354,
+              "formalSigma": 67.66631781061285,
+              "nIn": 90,
+              "nSide": 182
+            },
+            {
+              "depth": 28.645365449503288,
+              "formalSigma": 64.0697974475376,
+              "nIn": 90,
+              "nSide": 181
+            },
+            {
+              "depth": -67.73575400789386,
+              "formalSigma": 63.095608753113176,
+              "nIn": 90,
+              "nSide": 182
+            },
+            {
+              "depth": 188.861772590386,
+              "formalSigma": 74.13256293487915,
+              "nIn": 90,
+              "nSide": 123
+            },
+            {
+              "depth": 2.6398349463052626,
+              "formalSigma": 62.4563332730064,
+              "nIn": 90,
+              "nSide": 182
+            },
+            {
+              "depth": 49.34549000679272,
+              "formalSigma": 62.35660906140765,
+              "nIn": 90,
+              "nSide": 182
+            }
+          ],
+          "controlMedian": 17.31355019581382
+        },
+        {
+          "sector": 91,
+          "goodCadences": 10521,
+          "events": [
+            {
+              "epoch": 334,
+              "bjd": 2460776.984697507,
+              "depth": 319.13984894332856,
+              "formalSigma": 61.548496762965534,
+              "nIn": 91,
+              "nSide": 181
+            }
+          ],
+          "combined": {
+            "depthPpm": 319.13984894332856,
+            "formalSigmaPpm": 61.548496762965534,
+            "scatterInflatedSigmaPpm": 61.548496762965534,
+            "Q": 0,
+            "n": 1,
+            "eventRange": [
+              319.13984894332856,
+              319.13984894332856
+            ]
+          },
+          "controls": [
+            {
+              "depth": -6.265362248255823,
+              "formalSigma": 61.568524948595176,
+              "nIn": 91,
+              "nSide": 181
+            },
+            {
+              "depth": 79.66449350634403,
+              "formalSigma": 61.5709260615899,
+              "nIn": 91,
+              "nSide": 181
+            },
+            {
+              "depth": -62.20511899470449,
+              "formalSigma": 61.30299182683818,
+              "nIn": 91,
+              "nSide": 181
+            },
+            {
+              "depth": 20.237786381500886,
+              "formalSigma": 61.43396195746354,
+              "nIn": 91,
+              "nSide": 181
+            }
+          ],
+          "controlMedian": 6.986212066622532
+        }
+      ]
+    },
+    {
+      "baselineWindowDurations": 2,
+      "centralHalfWidthDurations": 0.3,
+      "sectors": [
+        {
+          "sector": 46,
+          "goodCadences": 16386,
+          "events": [
+            {
+              "epoch": 206,
+              "bjd": 2459554.281337507,
+              "depth": 418.0987615666366,
+              "formalSigma": 67.63750727737708,
+              "nIn": 68,
+              "nSide": 295
+            },
+            {
+              "epoch": 207,
+              "bjd": 2459563.8337075072,
+              "depth": 284.00296241764505,
+              "formalSigma": 65.80663906885765,
+              "nIn": 68,
+              "nSide": 295
+            },
+            {
+              "epoch": 208,
+              "bjd": 2459573.386077507,
+              "depth": 376.26715183653255,
+              "formalSigma": 65.13756616403171,
+              "nIn": 68,
+              "nSide": 295
+            }
+          ],
+          "combined": {
+            "depthPpm": 358.5178210898545,
+            "formalSigmaPpm": 38.20261434362214,
+            "scatterInflatedSigmaPpm": 39.44670371897744,
+            "Q": 2.132383254723998,
+            "n": 3,
+            "eventRange": [
+              284.00296241764505,
+              418.0987615666366
+            ]
+          },
+          "controls": [
+            {
+              "depth": -45.71346041170359,
+              "formalSigma": 71.50033040831127,
+              "nIn": 68,
+              "nSide": 268
+            },
+            {
+              "depth": 34.60899610907573,
+              "formalSigma": 66.83878028729487,
+              "nIn": 68,
+              "nSide": 294
+            },
+            {
+              "depth": -22.005562164514803,
+              "formalSigma": 65.86379274066645,
+              "nIn": 68,
+              "nSide": 295
+            },
+            {
+              "depth": 193.24079470801286,
+              "formalSigma": 79.6156911266023,
+              "nIn": 68,
+              "nSide": 180
+            },
+            {
+              "depth": -32.347394439755696,
+              "formalSigma": 65.22138986569054,
+              "nIn": 68,
+              "nSide": 294
+            },
+            {
+              "depth": -63.699617183622884,
+              "formalSigma": 65.09859437990563,
+              "nIn": 68,
+              "nSide": 295
+            }
+          ],
+          "controlMedian": -27.17647830213525
+        },
+        {
+          "sector": 91,
+          "goodCadences": 10521,
+          "events": [
+            {
+              "epoch": 334,
+              "bjd": 2460776.984697507,
+              "depth": 269.0982726553196,
+              "formalSigma": 64.44938527027409,
+              "nIn": 68,
+              "nSide": 294
+            }
+          ],
+          "combined": {
+            "depthPpm": 269.0982726553196,
+            "formalSigmaPpm": 64.44938527027409,
+            "scatterInflatedSigmaPpm": 64.44938527027409,
+            "Q": 0,
+            "n": 1,
+            "eventRange": [
+              269.0982726553196,
+              269.0982726553196
+            ]
+          },
+          "controls": [
+            {
+              "depth": 10.692552874595595,
+              "formalSigma": 64.46692639748925,
+              "nIn": 68,
+              "nSide": 294
+            },
+            {
+              "depth": 91.04409364961388,
+              "formalSigma": 64.47332510271863,
+              "nIn": 68,
+              "nSide": 294
+            },
+            {
+              "depth": -76.65793827216564,
+              "formalSigma": 64.19220549371892,
+              "nIn": 68,
+              "nSide": 294
+            },
+            {
+              "depth": -35.825101623973204,
+              "formalSigma": 64.32901960882235,
+              "nIn": 68,
+              "nSide": 294
+            }
+          ],
+          "controlMedian": -12.566274374688804
+        }
+      ]
+    },
+    {
+      "baselineWindowDurations": 2,
+      "centralHalfWidthDurations": 0.4,
+      "sectors": [
+        {
+          "sector": 46,
+          "goodCadences": 16386,
+          "events": [
+            {
+              "epoch": 206,
+              "bjd": 2459554.281337507,
+              "depth": 466.6730677972631,
+              "formalSigma": 60.5528421763811,
+              "nIn": 90,
+              "nSide": 295
+            },
+            {
+              "epoch": 207,
+              "bjd": 2459563.8337075072,
+              "depth": 300.031250190106,
+              "formalSigma": 58.90881010134621,
+              "nIn": 90,
+              "nSide": 295
+            },
+            {
+              "epoch": 208,
+              "bjd": 2459573.386077507,
+              "depth": 364.9228111957112,
+              "formalSigma": 58.31052542260931,
+              "nIn": 90,
+              "nSide": 295
+            }
+          ],
+          "combined": {
+            "depthPpm": 375.50856317383176,
+            "formalSigmaPpm": 34.19927634762706,
+            "scatterInflatedSigmaPpm": 48.008377152920566,
+            "Q": 3.941215787121623,
+            "n": 3,
+            "eventRange": [
+              300.031250190106,
+              466.6730677972631
+            ]
+          },
+          "controls": [
+            {
+              "depth": -26.31909673212361,
+              "formalSigma": 64.1893090445836,
+              "nIn": 90,
+              "nSide": 268
+            },
+            {
+              "depth": 62.19624355266774,
+              "formalSigma": 59.839722837691944,
+              "nIn": 90,
+              "nSide": 294
+            },
+            {
+              "depth": -28.242925918616173,
+              "formalSigma": 58.96062404130824,
+              "nIn": 90,
+              "nSide": 295
+            },
+            {
+              "depth": 183.19970537347598,
+              "formalSigma": 74.02760598877828,
+              "nIn": 90,
+              "nSide": 180
+            },
+            {
+              "depth": -20.35351926859486,
+              "formalSigma": 58.38893316178976,
+              "nIn": 90,
+              "nSide": 294
+            },
+            {
+              "depth": -17.200415789001095,
+              "formalSigma": 58.27436606859058,
+              "nIn": 90,
+              "nSide": 295
+            }
+          ],
+          "controlMedian": -18.776967528797975
+        },
+        {
+          "sector": 91,
+          "goodCadences": 10521,
+          "events": [
+            {
+              "epoch": 334,
+              "bjd": 2460776.984697507,
+              "depth": 282.34727882127,
+              "formalSigma": 57.455226491756015,
+              "nIn": 91,
+              "nSide": 294
+            },
+            {
+              "epoch": 336,
+              "bjd": 2460796.089437507,
+              "depth": 212.82501863080668,
+              "formalSigma": 80.29804953129626,
+              "nIn": 42,
+              "nSide": 222
+            }
+          ],
+          "combined": {
+            "depthPpm": 258.8060977090704,
+            "formalSigmaPpm": 46.72584663084624,
+            "scatterInflatedSigmaPpm": 46.72584663084625,
+            "Q": 0.49578461898328374,
+            "n": 2,
+            "eventRange": [
+              212.82501863080668,
+              282.34727882127
+            ]
+          },
+          "controls": [
+            {
+              "depth": 37.39960446206298,
+              "formalSigma": 57.47050738656886,
+              "nIn": 91,
+              "nSide": 294
+            },
+            {
+              "depth": 68.61716107900646,
+              "formalSigma": 57.47685210283755,
+              "nIn": 91,
+              "nSide": 294
+            },
+            {
+              "depth": -74.22351869356037,
+              "formalSigma": 57.225855334901595,
+              "nIn": 91,
+              "nSide": 294
+            },
+            {
+              "depth": -29.213039210219574,
+              "formalSigma": 57.34819758502497,
+              "nIn": 91,
+              "nSide": 294
+            }
+          ],
+          "controlMedian": 4.093282625921704
+        }
+      ]
+    },
+    {
+      "baselineWindowDurations": 2.5,
+      "centralHalfWidthDurations": 0.3,
+      "sectors": [
+        {
+          "sector": 46,
+          "goodCadences": 16386,
+          "events": [
+            {
+              "epoch": 206,
+              "bjd": 2459554.281337507,
+              "depth": 406.79749435441,
+              "formalSigma": 65.86384250167397,
+              "nIn": 68,
+              "nSide": 408
+            },
+            {
+              "epoch": 207,
+              "bjd": 2459563.8337075072,
+              "depth": 286.272566936407,
+              "formalSigma": 64.07670815953702,
+              "nIn": 68,
+              "nSide": 408
+            },
+            {
+              "epoch": 208,
+              "bjd": 2459573.386077507,
+              "depth": 354.3504502891733,
+              "formalSigma": 63.424900653479376,
+              "nIn": 68,
+              "nSide": 408
+            }
+          ],
+          "combined": {
+            "depthPpm": 348.13622640616995,
+            "formalSigmaPpm": 37.199067394149154,
+            "scatterInflatedSigmaPpm": 37.19906739414915,
+            "Q": 1.734965076000002,
+            "n": 3,
+            "eventRange": [
+              286.272566936407,
+              406.79749435441
+            ]
+          },
+          "controls": [
+            {
+              "depth": -42.63181914779016,
+              "formalSigma": 71.00459773278607,
+              "nIn": 68,
+              "nSide": 325
+            },
+            {
+              "depth": 31.233310836961554,
+              "formalSigma": 65.07236519578767,
+              "nIn": 68,
+              "nSide": 407
+            },
+            {
+              "depth": -57.16768998460577,
+              "formalSigma": 64.13310378896213,
+              "nIn": 68,
+              "nSide": 408
+            },
+            {
+              "depth": 193.57447495374504,
+              "formalSigma": 79.20660448134741,
+              "nIn": 68,
+              "nSide": 236
+            },
+            {
+              "depth": -55.22193375359061,
+              "formalSigma": 63.48897835105543,
+              "nIn": 68,
+              "nSide": 408
+            },
+            {
+              "depth": -46.04089164951944,
+              "formalSigma": 63.38605434700133,
+              "nIn": 68,
+              "nSide": 408
+            }
+          ],
+          "controlMedian": -44.3363553986548
+        },
+        {
+          "sector": 91,
+          "goodCadences": 10521,
+          "events": [
+            {
+              "epoch": 334,
+              "bjd": 2460776.984697507,
+              "depth": 285.2855879955787,
+              "formalSigma": 62.74501519146687,
+              "nIn": 68,
+              "nSide": 407
+            }
+          ],
+          "combined": {
+            "depthPpm": 285.2855879955787,
+            "formalSigmaPpm": 62.74501519146688,
+            "scatterInflatedSigmaPpm": 62.74501519146687,
+            "Q": 0,
+            "n": 1,
+            "eventRange": [
+              285.2855879955787,
+              285.2855879955787
+            ]
+          },
+          "controls": [
+            {
+              "depth": 31.25523542963458,
+              "formalSigma": 62.76290903434966,
+              "nIn": 68,
+              "nSide": 407
+            },
+            {
+              "depth": 57.56654577601519,
+              "formalSigma": 62.77039403939998,
+              "nIn": 68,
+              "nSide": 407
+            },
+            {
+              "depth": -71.25224870143614,
+              "formalSigma": 62.49662938252309,
+              "nIn": 68,
+              "nSide": 407
+            },
+            {
+              "depth": -39.328144287006786,
+              "formalSigma": 62.62748413934009,
+              "nIn": 68,
+              "nSide": 407
+            }
+          ],
+          "controlMedian": -4.036454428686103
+        }
+      ]
+    },
+    {
+      "baselineWindowDurations": 2.5,
+      "centralHalfWidthDurations": 0.4,
+      "sectors": [
+        {
+          "sector": 46,
+          "goodCadences": 16386,
+          "events": [
+            {
+              "epoch": 206,
+              "bjd": 2459554.281337507,
+              "depth": 455.3735103777542,
+              "formalSigma": 58.56492157600044,
+              "nIn": 90,
+              "nSide": 408
+            },
+            {
+              "epoch": 207,
+              "bjd": 2459563.8337075072,
+              "depth": 302.3007612301553,
+              "formalSigma": 56.969748487599745,
+              "nIn": 90,
+              "nSide": 408
+            },
+            {
+              "epoch": 208,
+              "bjd": 2459573.386077507,
+              "depth": 343.0052798342528,
+              "formalSigma": 56.3908666483834,
+              "nIn": 90,
+              "nSide": 408
+            }
+          ],
+          "combined": {
+            "depthPpm": 365.12456600275476,
+            "formalSigmaPpm": 33.07445009844058,
+            "scatterInflatedSigmaPpm": 45.25664945878045,
+            "Q": 3.7446353037829816,
+            "n": 3,
+            "eventRange": [
+              302.3007612301553,
+              455.3735103777542
+            ]
+          },
+          "controls": [
+            {
+              "depth": -23.234117373337185,
+              "formalSigma": 63.63587160612901,
+              "nIn": 90,
+              "nSide": 325
+            },
+            {
+              "depth": 58.81873103677772,
+              "formalSigma": 57.86004265580666,
+              "nIn": 90,
+              "nSide": 407
+            },
+            {
+              "depth": -63.40505118738962,
+              "formalSigma": 57.020590132595444,
+              "nIn": 90,
+              "nSide": 408
+            },
+            {
+              "depth": 183.5332083411995,
+              "formalSigma": 73.58716225382891,
+              "nIn": 90,
+              "nSide": 236
+            },
+            {
+              "depth": -43.227621245314545,
+              "formalSigma": 56.44667388638535,
+              "nIn": 90,
+              "nSide": 408
+            },
+            {
+              "depth": 0.4572306986743699,
+              "formalSigma": 56.355147680551525,
+              "nIn": 90,
+              "nSide": 408
+            }
+          ],
+          "controlMedian": -11.388443337331408
+        },
+        {
+          "sector": 91,
+          "goodCadences": 10521,
+          "events": [
+            {
+              "epoch": 334,
+              "bjd": 2460776.984697507,
+              "depth": 298.4642719502098,
+              "formalSigma": 55.53699919951867,
+              "nIn": 91,
+              "nSide": 407
+            },
+            {
+              "epoch": 336,
+              "bjd": 2460796.089437507,
+              "depth": 184.63483026125186,
+              "formalSigma": 78.07741248331124,
+              "nIn": 42,
+              "nSide": 335
+            }
+          ],
+          "combined": {
+            "depthPpm": 260.2209244338128,
+            "formalSigmaPpm": 45.2559889097224,
+            "scatterInflatedSigmaPpm": 53.76490739179564,
+            "Q": 1.4113856111375647,
+            "n": 2,
+            "eventRange": [
+              184.63483026125186,
+              298.4642719502098
+            ]
+          },
+          "controls": [
+            {
+              "depth": 58.08303318084646,
+              "formalSigma": 55.55251938734151,
+              "nIn": 91,
+              "nSide": 407
+            },
+            {
+              "depth": 35.023657153387816,
+              "formalSigma": 55.55974030754884,
+              "nIn": 91,
+              "nSide": 407
+            },
+            {
+              "depth": -68.79268422977619,
+              "formalSigma": 55.31712729929045,
+              "nIn": 91,
+              "nSide": 407
+            },
+            {
+              "depth": -32.732117788367255,
+              "formalSigma": 55.433230877571475,
+              "nIn": 91,
+              "nSide": 407
+            }
+          ],
+          "controlMedian": 1.1457696825102808
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "frozen timing from sector 46 only",
+    "two-sided baseline coverage",
+    "synthetic 400 ppm depth"
+  ],
+  "limitations": "Fixed central-box depth, not limb-darkened fit. Timing was estimated on training sector 46; sector 91 is held out only from timing tuning. Local flux baselines fit independently; control windows are descriptive, correlated noise and ephemeris errors omitted."
+}
